@@ -1,0 +1,95 @@
+{
+  "commit": "cd13ddc3ed3bccad21b05f38aab75912d4379f93",
+  "files": [
+    {
+      "path": "src/acoparallel/__init__.py",
+      "upstream": "06beda626d43b4aa167b33f794db927dc3a577df4aadd07403a5c446e3ae109a",
+      "english": "3eb2b4e9ad179c2c7cc827bbb0e6dfbbb685a284d73785229cd4f3f7ee84baec"
+    },
+    {
+      "path": "src/acoparallel/__main__.py",
+      "upstream": "8279ae9cb590c2496ba55a1191e1802e6e087cb9e98e86b4b5d700fc669bf035",
+      "english": "a3e414744ffdedf9fbff75555c69b4a2f820b41b6d421660a99fe53c6df14a28"
+    },
+    {
+      "path": "src/acoparallel/cli.py",
+      "upstream": "a6d9cbfe5390b26ef8f54c3c262e20169d0499acf3cc6bcd2f47a0022a911b3f",
+      "english": "feaae9a3ba8f9debd73b6a1deda32964794af0f9a1a70a2427d375dd0bd6f62f"
+    },
+    {
+      "path": "src/acoparallel/core/__init__.py",
+      "upstream": "8fb9ebbf3abd52bfe28db2d32f78ff3fb13a34a0fbc9ec801f92e75c13e059df",
+      "english": "6b27b9f26bcbced09ae075bae4eda3818dd9f3fb3d95cb627d1761c578695c7a"
+    },
+    {
+      "path": "src/acoparallel/core/aco.py",
+      "upstream": "1379179ef36352d6d1e0a281b60f08651a242cc6781565e6294fcf48e2cfafa3",
+      "english": "455a26aa17ff34bb1b6c60b04a61d6ca8f811d47d5af3d72e7a66fd1798012b0"
+    },
+    {
+      "path": "src/acoparallel/core/models.py",
+      "upstream": "5f4b788c8928d7cbdea18613ce20ee69be50f900ec72ee1f64b1e2ce0a80c621",
+      "english": "1853d4b64c24d4671e30996906094b6bfae8461e898ed50a527b1f6b1dbe352e"
+    },
+    {
+      "path": "src/acoparallel/io/__init__.py",
+      "upstream": "d3f8264cc9c11d8aadaa1d3c19c43811ea3e290f3594440307195bbddf07fd0a",
+      "english": "0a0ef97c82e1a93cd3bce8bae8f084dc52ab1bf52d8371c6d23df965e564208e"
+    },
+    {
+      "path": "src/acoparallel/io/exporter.py",
+      "upstream": "4a237f4960418e70b7f70eb9574262caf57a6b76e9ec6c1b8262264b37f6fe61",
+      "english": "863bc329de694c5c4ad81f75ac0eaae8d75490215186651f5a3e69b2ab054c57"
+    },
+    {
+      "path": "src/acoparallel/io/loader.py",
+      "upstream": "1145a0801b7bec83062b6ade7968cb0e3558894c147dd1b94db278323994b521",
+      "english": "c72c1ed54e546f05b00b379717ed0d7bccc63d8207e68901ada235583550b81c"
+    },
+    {
+      "path": "src/acoparallel/metrics/__init__.py",
+      "upstream": "3db41bb81d73744d9f7143b18afaa10ec3e18d43c79be4336390f0c64ea53c93",
+      "english": "2677559933675c21fefbdc7e61c468208869cf74535b4959de309bf8d3a59931"
+    },
+    {
+      "path": "src/acoparallel/metrics/profiler.py",
+      "upstream": "7c18cb2f61f66ac2f2d779c25c730694f3b71067912fdd42f8ba6fad3c2aa157",
+      "english": "6decdf93279be8f205df62c5c8e91d8669c018ea1ee1c95dabd163fb1676dd30"
+    },
+    {
+      "path": "src/acoparallel/parallel/__init__.py",
+      "upstream": "e02d9d49246c16bae5b0f34c899fd366221531427e587a06c2f7ab7ab0656c57",
+      "english": "758187c24ac4c14d3bf350ec13e91ccf7365bc5573956d1db0c1a4f9ffef852e"
+    },
+    {
+      "path": "src/acoparallel/parallel/coordinator.py",
+      "upstream": "e55c967461a9059cbc8adeb7138434e8bcd15a329b34d2197e42d9f3b1327c3b",
+      "english": "c580de0c6d2affc3e2188db8a94441a85895a4ca3030c6b89127ff7c02a21f51"
+    },
+    {
+      "path": "src/acoparallel/parallel/worker.py",
+      "upstream": "570a5ea00dfe5543913c36d2fe03d391318c02b62b9f070e2034cbcd0bfff1d4",
+      "english": "8328ba2c94f44f9b043c778f9549dd7aa2726b7fb5a2cd88edc689e9df5a31db"
+    },
+    {
+      "path": "src/acoparallel/sequential/__init__.py",
+      "upstream": "e1292ba2dbf3f2f3c97b37b27886b6ed1e4654a7b8f726ff8a8f6767de1ae9fd",
+      "english": "641829ed3c2282362883384b5db5c70bd30d74b76d4150b2710aff2ec179f37b"
+    },
+    {
+      "path": "src/acoparallel/sequential/runner.py",
+      "upstream": "69e37e343895112fc5922a6b357f44cfa0d2897541ad50c2108b7bb079a6f535",
+      "english": "a6b714a5c7a05cd953b434fe5f10abb079b0c9485700a68c2df57e53ebdbe835"
+    },
+    {
+      "path": "src/acoparallel/stats/__init__.py",
+      "upstream": "7eb7ad372b46302853b3bffeb42ade4ec700275a0ead63450a5bde9272a902fb",
+      "english": "5e1e1c8e57bb3d8614aa7c92fa044ff669338c20193aec843c8e3935b4626903"
+    },
+    {
+      "path": "src/acoparallel/stats/non_inferiority.py",
+      "upstream": "81151b357c7c43ba3bb21232f8f805601c64a39bc06775bd128eb82372ec7034",
+      "english": "e2193e4373564da5deb24211339fef519cb1219852af8cbc359ca19f7d88ca62"
+    }
+  ]
+}
