@@ -27,15 +27,15 @@ abstract: >-
   execution time and cluster compactness when grouping quantitative data
   on hybrid CPUs. The research team at the School of Mathematics of the
   Instituto Tecnológico de Costa Rica and student research assistant
-  Julio Josué Varela Venegas jointly publish this work.
+  Julio Josué Varela-Venegas jointly publish this work.
 
   Version 1.0.0 of the experimental package provides the protocols, Windows
   launchers, run schedule and 18 input matrices for two campaigns using the
   AcoParallel 0.1.0 library. The primary campaign comprises 7,368 runs on
   an Intel Core Ultra 9 275HX. The replication comprises 2,324 runs on an
   Intel Core i7-14700 using seven of the same matrices. The software
-  measures elapsed time and evaluates cluster compactness using the sum
-  of squared distances from observations to their cluster centroids.
+  measures elapsed time and evaluates cluster compactness using the mean
+  squared distance from observations to their cluster centroids.
 
   The MIT license covers the software only. The data, inventory and schedule
   are excluded. See data/README.md for data sources and terms of use.
