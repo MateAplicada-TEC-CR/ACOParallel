@@ -2,7 +2,9 @@
 
 This repository is a product of our joint research on ant colony optimization (ACO) for data clustering. We studied how the number of processes affects execution time and cluster compactness on hybrid CPUs.
 
-The research team affiliated with the **School of Mathematics at the Instituto Tecnológico de Costa Rica (TEC)** publishes this repository together with **Julio Josué Varela Venegas**, a student researcher on the team. Varela Venegas developed the [original AcoParallel software](https://github.com/Jjvv21/AcoParallel).
+The research team affiliated with the **School of Mathematics at the Instituto Tecnológico de Costa Rica (TEC)** and **Julio Josué Varela Venegas**, a student research assistant on the project, jointly publish this repository.
+
+The team provided the sequential ACO algorithm for data clustering. Varela Venegas was responsible for its parallel implementation in [AcoParallel](https://github.com/Jjvv21/AcoParallel).
 
 ## Reproducing the experiments
 
