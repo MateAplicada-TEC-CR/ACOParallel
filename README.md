@@ -1,5 +1,7 @@
 # ACOParallel
 
+[MIT License for software](LICENSE) · [Data sources and terms](data/README.md)
+
 This repository is a product of our joint research on ant colony optimization (ACO) for data clustering. We studied how the number of processes affects execution time and cluster compactness on hybrid CPUs.
 
 The research team affiliated with the **School of Mathematics at the Instituto Tecnológico de Costa Rica (TEC)** and **Julio Josué Varela Venegas**, a student research assistant on the project, jointly publish this repository.
@@ -16,6 +18,8 @@ This repository provides the experimental protocols, 18 shared input matrices an
 | [Replica.cmd](Replica.cmd) | Intel Core i7-14700, 8 P + 12 E, two logical threads per P core | 7 | 2,324 |
 
 The replication profile uses a subset of the primary matrices. It runs 2,244 trials when the processor lacks the six required pairs of logical threads. The program reports the omission and never substitutes other cores for the HT block.
+
+**Verifying the R9 supplement?** Download the [repository ZIP for revision `b8e682f`](https://github.com/MateAplicada-TEC-CR/ACOParallel/archive/b8e682fb62e8c366220c3bf77ac3ffe28446097e.zip) and pass it to `Verificar.py --repo`. The verifier checks the exact files cited in the article, including the README.
 
 ## Quick start on Windows
 
@@ -53,8 +57,14 @@ To use the **unmodified upstream source**, extract the [exact upstream revision]
 .\.venv\Scripts\python.exe -B run.py replica smoke --original D:\AcoSource --output D:\OriginalRuns
 ```
 
-Each module is checked against [source.json](upstream/source.json). The package's own CLI uses other defaults. Use `run.py` or the Windows launchers for the study protocols. The upstream source license applies to that package. Data sources, transformations and attribution are listed separately.
+Each module is checked against [source.json](upstream/source.json). The package's own CLI uses other defaults. Use `run.py` or the Windows launchers for the study protocols.
 
 - [Experimental design and output fields](docs/protocol.md)
 - [Data provenance and numeric checks](data/README.md)
 - [Verification and recovery](docs/verification.md)
+
+## License
+
+The [MIT License](LICENSE) covers all software in this repository, including the AcoParallel implementation, the two campaign runners, the Windows launchers and the tests. The bundled AcoParallel library retains [Julio Josué Varela Venegas’s original MIT notice](upstream/LICENSE).
+
+The software license excludes the data, including the 18 input matrices, their inventory and the campaign schedule. See [data sources, attribution and terms of use](data/README.md) for the conditions that apply to each dataset.
