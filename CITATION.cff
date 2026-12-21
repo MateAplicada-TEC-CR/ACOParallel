@@ -1,33 +1,44 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it using the metadata in this file."
 type: software
-title: "ACOParallel: experimental campaigns on choosing the number of processes in a parallel ant colony clustering algorithm on hybrid CPUs"
+title: "ACOParallel: Reproducible Experimental Campaigns for Parallel Ant Colony Clustering on Hybrid CPUs"
 version: 1.0.0
+date-released: "2026-12-20"
 authors:
   - family-names: "Chavarría-Molina"
     given-names: "Jeffry"
-    affiliation: "Escuela de Matemática, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
+    affiliation: "School of Mathematics, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
     orcid: "https://orcid.org/0000-0002-8943-4475"
   - family-names: "Fallas-Monge"
     given-names: "Juan José"
-    affiliation: "Escuela de Matemática, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
+    affiliation: "School of Mathematics, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
     orcid: "https://orcid.org/0000-0002-8566-4177"
   - family-names: "Soto-Quiros"
     given-names: "Juan Pablo"
-    affiliation: "Escuela de Matemática, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
+    affiliation: "School of Mathematics, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
     orcid: "https://orcid.org/0000-0003-2903-3116"
   - family-names: "Varela-Venegas"
     given-names: "Julio Josué"
-    affiliation: "Escuela de Matemática, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
+    affiliation: "School of Mathematics, Instituto Tecnológico de Costa Rica, Cartago, Costa Rica"
 repository-code: "https://github.com/MateAplicada-TEC-CR/ACOParallel"
 license: MIT
 abstract: >-
-  Experimental protocols, campaign runners, schedule and 18 input matrices to
-  repeat the two Windows campaigns of the study: the primary campaign with
-  AcoParallel 0.1.0 on an Intel Core Ultra 9 275HX (7,368 runs) and the
-  replication on an Intel Core i7-14700 (2,324 runs). The MIT License covers
-  the software only. The data, inventory and schedule are subject to the
-  sources and terms described in data/README.md.
+  This package supports a study of how the number of processes affects
+  execution time and cluster compactness when grouping quantitative data
+  on hybrid CPUs. The research team at the School of Mathematics of the
+  Instituto Tecnológico de Costa Rica and student research assistant
+  Julio Josué Varela Venegas jointly publish this work.
+
+  Version 1.0.0 of the experimental package provides the protocols, Windows
+  launchers, run schedule and 18 input matrices for two campaigns using the
+  AcoParallel 0.1.0 library. The primary campaign comprises 7,368 runs on
+  an Intel Core Ultra 9 275HX. The replication comprises 2,324 runs on an
+  Intel Core i7-14700 using seven of the same matrices. The software
+  measures elapsed time and evaluates cluster compactness using the sum
+  of squared distances from observations to their cluster centroids.
+
+  The MIT license covers the software only. The data, inventory and schedule
+  are excluded. See data/README.md for data sources and terms of use.
 keywords:
   - clustering
   - ant colony optimization
@@ -35,3 +46,6 @@ keywords:
   - multiprocessing
   - shared memory
   - reproducibility
+  - parallel computing
+  - performance evaluation
+  - cluster compactness
