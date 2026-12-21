@@ -1,4 +1,6 @@
-# Aco Paralel
+# ACOParallel
+
+Windows experiments for the study of execution time and cluster compactness on hybrid CPUs. The [original AcoParallel library](https://github.com/Jjvv21/AcoParallel) is maintained by Julio Josué Varela Venegas. This repository provides the experimental protocols, the shared input matrices and an English edition of the library.
 
 Reproduce the two AcoParallel 0.1.0 experiments on hybrid Windows CPUs. Both campaigns use one [dataset inventory](data/inventory.csv), one execution engine and one [ordered schedule](plans/schedule.csv). The repository contains **inputs and code only**. Measurements are created on your computer.
 

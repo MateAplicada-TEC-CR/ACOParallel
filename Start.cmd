@@ -38,7 +38,7 @@ goto menu
 set "PLAN=replica"
 :menu
 echo.
-echo Aco Paralel / %PLAN%
+echo ACOParallel / %PLAN%
 echo 1. Verify inputs and hardware
 echo 2. Start or resume the smoke test
 echo 3. Start or resume the formal campaign
